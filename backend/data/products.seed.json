@@ -1,0 +1,2222 @@
+[
+  {
+    "name": "Nike Air Max Plus 'Navy/White'",
+    "description": "Iconic silhouette reimagined with premium suede and mesh, layered panels and plush cushioning for everyday comfort with standout style. Colorway: Navy/White.",
+    "price": 50999,
+    "brand": "Nike",
+    "category": "lifestyle",
+    "images": [
+      "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1539185441755-769473a23570?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1512374382149-233c42b6a83b?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "stock": 22,
+    "isActive": true
+  },
+  {
+    "name": "Nike Air Max 97 'Navy/White'",
+    "description": "Iconic silhouette reimagined with premium suede and mesh, layered panels and plush cushioning for everyday comfort with standout style. Colorway: Navy/White.",
+    "price": 44499,
+    "brand": "Nike",
+    "category": "lifestyle",
+    "images": [
+      "https://images.unsplash.com/photo-1607522370275-f14206abe5d3?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1597045566677-8cf032ed6634?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1539185441755-769473a23570?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "stock": 22,
+    "isActive": true
+  },
+  {
+    "name": "Caterpillar Colorado 2.0 'Burgundy'",
+    "description": "Rugged premium leather boot with reinforced stitching, cushioned footbed and grippy lug outsole. Made to age beautifully with wear. Colorway: Burgundy.",
+    "price": 43499,
+    "brand": "Caterpillar",
+    "category": "boots",
+    "images": [
+      "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "stock": 106,
+    "isActive": true
+  },
+  {
+    "name": "Onitsuka Tiger Mexico 66 'University Red'",
+    "description": "A timeless low-profile sneaker with premium leather uppers, cushioned insole and durable rubber cupsole. Built for all-day street style. Colorway: University Red.",
+    "price": 36499,
+    "brand": "Onitsuka Tiger",
+    "category": "sneakers",
+    "images": [
+      "https://images.unsplash.com/photo-1539185441755-769473a23570?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1584735175315-9d5df23860e6?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1512374382149-233c42b6a83b?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "stock": 75,
+    "isActive": true
+  },
+  {
+    "name": "Berluti Alessandro Démesure 'Triple Black'",
+    "description": "Handcrafted from full-grain calfskin with Goodyear-welted leather sole. A refined classic for office wear, weddings and formal occasions. Colorway: Triple Black.",
+    "price": 57499,
+    "brand": "Berluti",
+    "category": "formal",
+    "images": [
+      "https://images.unsplash.com/photo-1551107696-a4b0c5a0d9a2?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1514989940723-e8e51635b782?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1600269452121-4f2416e55c28?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "stock": 60,
+    "isActive": true
+  },
+  {
+    "name": "Adidas Campus 00s 'Bone/Gum'",
+    "description": "Iconic silhouette reimagined with premium suede and mesh, layered panels and plush cushioning for everyday comfort with standout style. Colorway: Bone/Gum.",
+    "price": 69499,
+    "brand": "Adidas",
+    "category": "lifestyle",
+    "images": [
+      "https://images.unsplash.com/photo-1514989940723-e8e51635b782?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1460353581641-37baddab0fa2?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1560769629-975ec94e6a86?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "stock": 18,
+    "isActive": true
+  },
+  {
+    "name": "Nike Dunk Low Retro SE 'University Red'",
+    "description": "A timeless low-profile sneaker with premium leather uppers, cushioned insole and durable rubber cupsole. Built for all-day street style. Colorway: University Red.",
+    "price": 28499,
+    "brand": "Nike",
+    "category": "sneakers",
+    "images": [
+      "https://images.unsplash.com/photo-1460353581641-37baddab0fa2?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "stock": 25,
+    "isActive": true
+  },
+  {
+    "name": "G.H. Bass Weejuns Larson Penny 'Burgundy'",
+    "description": "Slip-on elegance in soft premium leather with hand-stitched apron toe and leather lining. Perfect for smart-casual and summer dressing. Colorway: Burgundy.",
+    "price": 79499,
+    "brand": "G.H. Bass",
+    "category": "loafers",
+    "images": [
+      "https://images.unsplash.com/photo-1584735175315-9d5df23860e6?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1600269452121-4f2416e55c28?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "stock": 0,
+    "isActive": false
+  },
+  {
+    "name": "Nike Pegasus 41 'Cognac Brown'",
+    "description": "Engineered mesh upper with responsive foam midsole for a smooth, energetic ride. Ideal for daily training, tempo runs and long distances. Colorway: Cognac Brown.",
+    "price": 13999,
+    "brand": "Nike",
+    "category": "running",
+    "images": [
+      "https://images.unsplash.com/photo-1597045566677-8cf032ed6634?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1584735175315-9d5df23860e6?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "stock": 109,
+    "isActive": true
+  },
+  {
+    "name": "J.M. Weston 180 Moccasin 'White/Sail'",
+    "description": "Slip-on elegance in soft premium leather with hand-stitched apron toe and leather lining. Perfect for smart-casual and summer dressing. Colorway: White/Sail.",
+    "price": 79999,
+    "brand": "J.M. Weston",
+    "category": "loafers",
+    "images": [
+      "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1551107696-a4b0c5a0d9a2?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "stock": 72,
+    "isActive": true
+  },
+  {
+    "name": "Sebago Dan Penny Loafer 'Off-White/Cream'",
+    "description": "Slip-on elegance in soft premium leather with hand-stitched apron toe and leather lining. Perfect for smart-casual and summer dressing. Colorway: Off-White/Cream.",
+    "price": 65499,
+    "brand": "Sebago",
+    "category": "loafers",
+    "images": [
+      "https://images.unsplash.com/photo-1551107696-a4b0c5a0d9a2?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "stock": 90,
+    "isActive": true
+  },
+  {
+    "name": "Common Projects Achilles Low 'University Red'",
+    "description": "A timeless low-profile sneaker with premium leather uppers, cushioned insole and durable rubber cupsole. Built for all-day street style. Colorway: University Red.",
+    "price": 33499,
+    "brand": "Common Projects",
+    "category": "sneakers",
+    "images": [
+      "https://images.unsplash.com/photo-1460353581641-37baddab0fa2?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1512374382149-233c42b6a83b?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "stock": 13,
+    "isActive": true
+  },
+  {
+    "name": "Allen Edmonds Park Avenue Oxford 'Dark Grey'",
+    "description": "Handcrafted from full-grain calfskin with Goodyear-welted leather sole. A refined classic for office wear, weddings and formal occasions. Colorway: Dark Grey.",
+    "price": 14499,
+    "brand": "Allen Edmonds",
+    "category": "formal",
+    "images": [
+      "https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1597045566677-8cf032ed6634?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1584735175315-9d5df23860e6?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "stock": 0,
+    "isActive": false
+  },
+  {
+    "name": "Church's Consul Oxford 'Triple Black'",
+    "description": "Handcrafted from full-grain calfskin with Goodyear-welted leather sole. A refined classic for office wear, weddings and formal occasions. Colorway: Triple Black.",
+    "price": 27999,
+    "brand": "Church's",
+    "category": "formal",
+    "images": [
+      "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1600269452121-4f2416e55c28?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      7,
+      8,
+      9,
+      10
+    ],
+    "stock": 40,
+    "isActive": true
+  },
+  {
+    "name": "Cole Haan Pinch Penny Loafer 'University Red'",
+    "description": "Slip-on elegance in soft premium leather with hand-stitched apron toe and leather lining. Perfect for smart-casual and summer dressing. Colorway: University Red.",
+    "price": 73499,
+    "brand": "Cole Haan",
+    "category": "loafers",
+    "images": [
+      "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1597045566677-8cf032ed6634?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "stock": 65,
+    "isActive": true
+  },
+  {
+    "name": "New Balance 9060 'Olive'",
+    "description": "Iconic silhouette reimagined with premium suede and mesh, layered panels and plush cushioning for everyday comfort with standout style. Colorway: Olive.",
+    "price": 34999,
+    "brand": "New Balance",
+    "category": "lifestyle",
+    "images": [
+      "https://images.unsplash.com/photo-1607522370275-f14206abe5d3?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1588361861040-ac9b1018f6d5?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1584735175315-9d5df23860e6?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "stock": 115,
+    "isActive": true
+  },
+  {
+    "name": "Salomon XT-6 'Sand'",
+    "description": "Iconic silhouette reimagined with premium suede and mesh, layered panels and plush cushioning for everyday comfort with standout style. Colorway: Sand.",
+    "price": 16999,
+    "brand": "Salomon",
+    "category": "lifestyle",
+    "images": [
+      "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1539185441755-769473a23570?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "stock": 107,
+    "isActive": true
+  },
+  {
+    "name": "Allen Edmonds Higgins Mill 'White/Sail'",
+    "description": "Rugged premium leather boot with reinforced stitching, cushioned footbed and grippy lug outsole. Made to age beautifully with wear. Colorway: White/Sail.",
+    "price": 27499,
+    "brand": "Allen Edmonds",
+    "category": "boots",
+    "images": [
+      "https://images.unsplash.com/photo-1551107696-a4b0c5a0d9a2?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1512374382149-233c42b6a83b?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "stock": 40,
+    "isActive": true
+  },
+  {
+    "name": "Loake Imperial Penny 'Tan Suede'",
+    "description": "Slip-on elegance in soft premium leather with hand-stitched apron toe and leather lining. Perfect for smart-casual and summer dressing. Colorway: Tan Suede.",
+    "price": 42499,
+    "brand": "Loake",
+    "category": "loafers",
+    "images": [
+      "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1512374382149-233c42b6a83b?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1551107696-a4b0c5a0d9a2?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "stock": 88,
+    "isActive": true
+  },
+  {
+    "name": "Puma MB.03 'Burgundy'",
+    "description": "Court-ready performance with lockdown fit, responsive cushioning and multidirectional traction for quick cuts and explosive moves. Colorway: Burgundy.",
+    "price": 11999,
+    "brand": "Puma",
+    "category": "basketball",
+    "images": [
+      "https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1560769629-975ec94e6a86?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1607522370275-f14206abe5d3?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "stock": 32,
+    "isActive": true
+  },
+  {
+    "name": "Jordan Air Jordan 1 Retro High OG 'Olive'",
+    "description": "Court-ready performance with lockdown fit, responsive cushioning and multidirectional traction for quick cuts and explosive moves. Colorway: Olive.",
+    "price": 12999,
+    "brand": "Jordan",
+    "category": "basketball",
+    "images": [
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1539185441755-769473a23570?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1514989940723-e8e51635b782?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "stock": 105,
+    "isActive": true
+  },
+  {
+    "name": "New Balance Fresh Foam X 1080v14 'Tan Suede'",
+    "description": "Engineered mesh upper with responsive foam midsole for a smooth, energetic ride. Ideal for daily training, tempo runs and long distances. Colorway: Tan Suede.",
+    "price": 14499,
+    "brand": "New Balance",
+    "category": "running",
+    "images": [
+      "https://images.unsplash.com/photo-1551107696-a4b0c5a0d9a2?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "stock": 32,
+    "isActive": true
+  },
+  {
+    "name": "Jordan Air Jordan 11 Retro 'Triple Black'",
+    "description": "Court-ready performance with lockdown fit, responsive cushioning and multidirectional traction for quick cuts and explosive moves. Colorway: Triple Black.",
+    "price": 21499,
+    "brand": "Jordan",
+    "category": "basketball",
+    "images": [
+      "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1600269452121-4f2416e55c28?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1584735175315-9d5df23860e6?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "stock": 0,
+    "isActive": true
+  },
+  {
+    "name": "Danner Mountain Light 'Burgundy'",
+    "description": "Rugged premium leather boot with reinforced stitching, cushioned footbed and grippy lug outsole. Made to age beautifully with wear. Colorway: Burgundy.",
+    "price": 21499,
+    "brand": "Danner",
+    "category": "boots",
+    "images": [
+      "https://images.unsplash.com/photo-1460353581641-37baddab0fa2?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1560769629-975ec94e6a86?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "stock": 13,
+    "isActive": true
+  },
+  {
+    "name": "Dr. Martens 1460 Smooth 'University Red'",
+    "description": "Rugged premium leather boot with reinforced stitching, cushioned footbed and grippy lug outsole. Made to age beautifully with wear. Colorway: University Red.",
+    "price": 26499,
+    "brand": "Dr. Martens",
+    "category": "boots",
+    "images": [
+      "https://images.unsplash.com/photo-1597045566677-8cf032ed6634?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "stock": 58,
+    "isActive": true
+  },
+  {
+    "name": "Adidas Forum Low 'University Red'",
+    "description": "Iconic silhouette reimagined with premium suede and mesh, layered panels and plush cushioning for everyday comfort with standout style. Colorway: University Red.",
+    "price": 78499,
+    "brand": "Adidas",
+    "category": "lifestyle",
+    "images": [
+      "https://images.unsplash.com/photo-1514989940723-e8e51635b782?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1600269452121-4f2416e55c28?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "stock": 55,
+    "isActive": true
+  },
+  {
+    "name": "Red Wing Classic Moc 875 'Bone/Gum'",
+    "description": "Rugged premium leather boot with reinforced stitching, cushioned footbed and grippy lug outsole. Made to age beautifully with wear. Colorway: Bone/Gum.",
+    "price": 53499,
+    "brand": "Red Wing",
+    "category": "boots",
+    "images": [
+      "https://images.unsplash.com/photo-1600269452121-4f2416e55c28?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "stock": 77,
+    "isActive": true
+  },
+  {
+    "name": "Saucony Endorphin Speed 4 'White/Sail'",
+    "description": "Engineered mesh upper with responsive foam midsole for a smooth, energetic ride. Ideal for daily training, tempo runs and long distances. Colorway: White/Sail.",
+    "price": 10999,
+    "brand": "Saucony",
+    "category": "running",
+    "images": [
+      "https://images.unsplash.com/photo-1460353581641-37baddab0fa2?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1514989940723-e8e51635b782?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "stock": 117,
+    "isActive": true
+  },
+  {
+    "name": "UGG Neumel Chukka 'White/Sail'",
+    "description": "Rugged premium leather boot with reinforced stitching, cushioned footbed and grippy lug outsole. Made to age beautifully with wear. Colorway: White/Sail.",
+    "price": 26999,
+    "brand": "UGG",
+    "category": "boots",
+    "images": [
+      "https://images.unsplash.com/photo-1560769629-975ec94e6a86?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1512374382149-233c42b6a83b?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1551107696-a4b0c5a0d9a2?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "stock": 83,
+    "isActive": true
+  },
+  {
+    "name": "Nike LeBron 21 'University Red'",
+    "description": "Court-ready performance with lockdown fit, responsive cushioning and multidirectional traction for quick cuts and explosive moves. Colorway: University Red.",
+    "price": 20499,
+    "brand": "Nike",
+    "category": "basketball",
+    "images": [
+      "https://images.unsplash.com/photo-1551107696-a4b0c5a0d9a2?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "stock": 22,
+    "isActive": true
+  },
+  {
+    "name": "Reebok Club C 85 Vintage 'Cognac Brown'",
+    "description": "A timeless low-profile sneaker with premium leather uppers, cushioned insole and durable rubber cupsole. Built for all-day street style. Colorway: Cognac Brown.",
+    "price": 16499,
+    "brand": "Reebok",
+    "category": "sneakers",
+    "images": [
+      "https://images.unsplash.com/photo-1551107696-a4b0c5a0d9a2?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1514989940723-e8e51635b782?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "stock": 31,
+    "isActive": true
+  },
+  {
+    "name": "Asics GT-2160 'Sand'",
+    "description": "Iconic silhouette reimagined with premium suede and mesh, layered panels and plush cushioning for everyday comfort with standout style. Colorway: Sand.",
+    "price": 54999,
+    "brand": "Asics",
+    "category": "lifestyle",
+    "images": [
+      "https://images.unsplash.com/photo-1514989940723-e8e51635b782?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1460353581641-37baddab0fa2?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "stock": 113,
+    "isActive": true
+  },
+  {
+    "name": "Cole Haan OriginalGrand Wingtip 'Triple Black'",
+    "description": "Handcrafted from full-grain calfskin with Goodyear-welted leather sole. A refined classic for office wear, weddings and formal occasions. Colorway: Triple Black.",
+    "price": 18999,
+    "brand": "Cole Haan",
+    "category": "formal",
+    "images": [
+      "https://images.unsplash.com/photo-1514989940723-e8e51635b782?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "stock": 21,
+    "isActive": true
+  },
+  {
+    "name": "Magnanni Rafa Cap Toe 'University Red'",
+    "description": "Handcrafted from full-grain calfskin with Goodyear-welted leather sole. A refined classic for office wear, weddings and formal occasions. Colorway: University Red.",
+    "price": 29999,
+    "brand": "Magnanni",
+    "category": "formal",
+    "images": [
+      "https://images.unsplash.com/photo-1512374382149-233c42b6a83b?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1551107696-a4b0c5a0d9a2?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1607522370275-f14206abe5d3?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      7,
+      8,
+      9,
+      10
+    ],
+    "stock": 19,
+    "isActive": true
+  },
+  {
+    "name": "Clarks Un Hugh Lace 'White/Sail'",
+    "description": "Slip-on elegance in soft premium leather with hand-stitched apron toe and leather lining. Perfect for smart-casual and summer dressing. Colorway: White/Sail.",
+    "price": 29499,
+    "brand": "Clarks",
+    "category": "loafers",
+    "images": [
+      "https://images.unsplash.com/photo-1588361861040-ac9b1018f6d5?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1597045566677-8cf032ed6634?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1551107696-a4b0c5a0d9a2?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "stock": 21,
+    "isActive": true
+  },
+  {
+    "name": "New Balance 2002R 'Triple Black'",
+    "description": "Iconic silhouette reimagined with premium suede and mesh, layered panels and plush cushioning for everyday comfort with standout style. Colorway: Triple Black.",
+    "price": 50499,
+    "brand": "New Balance",
+    "category": "lifestyle",
+    "images": [
+      "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1588361861040-ac9b1018f6d5?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "stock": 90,
+    "isActive": true
+  },
+  {
+    "name": "Paraboot Michael Derby Boot 'White/Sail'",
+    "description": "Rugged premium leather boot with reinforced stitching, cushioned footbed and grippy lug outsole. Made to age beautifully with wear. Colorway: White/Sail.",
+    "price": 33999,
+    "brand": "Paraboot",
+    "category": "boots",
+    "images": [
+      "https://images.unsplash.com/photo-1607522370275-f14206abe5d3?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "stock": 107,
+    "isActive": true
+  },
+  {
+    "name": "Balenciaga Triple S 'Bone/Gum'",
+    "description": "Iconic silhouette reimagined with premium suede and mesh, layered panels and plush cushioning for everyday comfort with standout style. Colorway: Bone/Gum.",
+    "price": 63999,
+    "brand": "Balenciaga",
+    "category": "lifestyle",
+    "images": [
+      "https://images.unsplash.com/photo-1600269452121-4f2416e55c28?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1607522370275-f14206abe5d3?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "stock": 105,
+    "isActive": true
+  },
+  {
+    "name": "R.M. Williams Comfort Craftsman 'Sand'",
+    "description": "Rugged premium leather boot with reinforced stitching, cushioned footbed and grippy lug outsole. Made to age beautifully with wear. Colorway: Sand.",
+    "price": 17999,
+    "brand": "R.M. Williams",
+    "category": "boots",
+    "images": [
+      "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "stock": 63,
+    "isActive": true
+  },
+  {
+    "name": "Veja V-10 Leather 'Dark Grey'",
+    "description": "A timeless low-profile sneaker with premium leather uppers, cushioned insole and durable rubber cupsole. Built for all-day street style. Colorway: Dark Grey.",
+    "price": 28999,
+    "brand": "Veja",
+    "category": "sneakers",
+    "images": [
+      "https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1584735175315-9d5df23860e6?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "stock": 56,
+    "isActive": true
+  },
+  {
+    "name": "Adidas Harden Vol. 8 'Dark Grey'",
+    "description": "Court-ready performance with lockdown fit, responsive cushioning and multidirectional traction for quick cuts and explosive moves. Colorway: Dark Grey.",
+    "price": 16499,
+    "brand": "Adidas",
+    "category": "basketball",
+    "images": [
+      "https://images.unsplash.com/photo-1514989940723-e8e51635b782?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1588361861040-ac9b1018f6d5?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1460353581641-37baddab0fa2?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "stock": 112,
+    "isActive": true
+  },
+  {
+    "name": "Hoka Bondi 8 'Burgundy'",
+    "description": "Engineered mesh upper with responsive foam midsole for a smooth, energetic ride. Ideal for daily training, tempo runs and long distances. Colorway: Burgundy.",
+    "price": 15499,
+    "brand": "Hoka",
+    "category": "running",
+    "images": [
+      "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1514989940723-e8e51635b782?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1560769629-975ec94e6a86?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "stock": 38,
+    "isActive": true
+  },
+  {
+    "name": "New Balance TWO WXY v4 'Triple Black'",
+    "description": "Court-ready performance with lockdown fit, responsive cushioning and multidirectional traction for quick cuts and explosive moves. Colorway: Triple Black.",
+    "price": 13999,
+    "brand": "New Balance",
+    "category": "basketball",
+    "images": [
+      "https://images.unsplash.com/photo-1588361861040-ac9b1018f6d5?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1600269452121-4f2416e55c28?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1607522370275-f14206abe5d3?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "stock": 70,
+    "isActive": true
+  },
+  {
+    "name": "Nike Air Max 90 'White/Sail'",
+    "description": "Iconic silhouette reimagined with premium suede and mesh, layered panels and plush cushioning for everyday comfort with standout style. Colorway: White/Sail.",
+    "price": 60499,
+    "brand": "Nike",
+    "category": "lifestyle",
+    "images": [
+      "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1514989940723-e8e51635b782?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "stock": 5,
+    "isActive": true
+  },
+  {
+    "name": "Adidas Adizero Boston 12 'Burgundy'",
+    "description": "Engineered mesh upper with responsive foam midsole for a smooth, energetic ride. Ideal for daily training, tempo runs and long distances. Colorway: Burgundy.",
+    "price": 22999,
+    "brand": "Adidas",
+    "category": "running",
+    "images": [
+      "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1588361861040-ac9b1018f6d5?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1607522370275-f14206abe5d3?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "stock": 90,
+    "isActive": true
+  },
+  {
+    "name": "John Lobb City II Oxford 'Dark Grey'",
+    "description": "Handcrafted from full-grain calfskin with Goodyear-welted leather sole. A refined classic for office wear, weddings and formal occasions. Colorway: Dark Grey.",
+    "price": 53999,
+    "brand": "John Lobb",
+    "category": "formal",
+    "images": [
+      "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1460353581641-37baddab0fa2?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "stock": 57,
+    "isActive": true
+  },
+  {
+    "name": "Hugo Boss Colby Derby 'Dark Grey'",
+    "description": "Handcrafted from full-grain calfskin with Goodyear-welted leather sole. A refined classic for office wear, weddings and formal occasions. Colorway: Dark Grey.",
+    "price": 39499,
+    "brand": "Hugo Boss",
+    "category": "formal",
+    "images": [
+      "https://images.unsplash.com/photo-1551107696-a4b0c5a0d9a2?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "stock": 53,
+    "isActive": true
+  },
+  {
+    "name": "Clarks Craft Arlo Oxford 'University Red'",
+    "description": "Handcrafted from full-grain calfskin with Goodyear-welted leather sole. A refined classic for office wear, weddings and formal occasions. Colorway: University Red.",
+    "price": 61999,
+    "brand": "Clarks",
+    "category": "formal",
+    "images": [
+      "https://images.unsplash.com/photo-1584735175315-9d5df23860e6?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1597045566677-8cf032ed6634?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "stock": 111,
+    "isActive": true
+  },
+  {
+    "name": "New Balance 550 'Triple Black'",
+    "description": "A timeless low-profile sneaker with premium leather uppers, cushioned insole and durable rubber cupsole. Built for all-day street style. Colorway: Triple Black.",
+    "price": 28999,
+    "brand": "New Balance",
+    "category": "sneakers",
+    "images": [
+      "https://images.unsplash.com/photo-1607522370275-f14206abe5d3?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1597045566677-8cf032ed6634?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1600269452121-4f2416e55c28?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "stock": 61,
+    "isActive": true
+  },
+  {
+    "name": "Nike KD 17 'University Red'",
+    "description": "Court-ready performance with lockdown fit, responsive cushioning and multidirectional traction for quick cuts and explosive moves. Colorway: University Red.",
+    "price": 15499,
+    "brand": "Nike",
+    "category": "basketball",
+    "images": [
+      "https://images.unsplash.com/photo-1560769629-975ec94e6a86?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "stock": 86,
+    "isActive": true
+  },
+  {
+    "name": "Tricker's Stow Country Boot 'Off-White/Cream'",
+    "description": "Rugged premium leather boot with reinforced stitching, cushioned footbed and grippy lug outsole. Made to age beautifully with wear. Colorway: Off-White/Cream.",
+    "price": 32999,
+    "brand": "Tricker's",
+    "category": "boots",
+    "images": [
+      "https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1584735175315-9d5df23860e6?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "stock": 23,
+    "isActive": true
+  },
+  {
+    "name": "Asics Gel-Kayano 14 'Triple Black'",
+    "description": "Iconic silhouette reimagined with premium suede and mesh, layered panels and plush cushioning for everyday comfort with standout style. Colorway: Triple Black.",
+    "price": 15999,
+    "brand": "Asics",
+    "category": "lifestyle",
+    "images": [
+      "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1512374382149-233c42b6a83b?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "stock": 85,
+    "isActive": true
+  },
+  {
+    "name": "Adidas Samba OG 'Off-White/Cream'",
+    "description": "A timeless low-profile sneaker with premium leather uppers, cushioned insole and durable rubber cupsole. Built for all-day street style. Colorway: Off-White/Cream.",
+    "price": 21499,
+    "brand": "Adidas",
+    "category": "sneakers",
+    "images": [
+      "https://images.unsplash.com/photo-1539185441755-769473a23570?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1584735175315-9d5df23860e6?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "stock": 88,
+    "isActive": true
+  },
+  {
+    "name": "Puma Palermo 'Sand'",
+    "description": "Iconic silhouette reimagined with premium suede and mesh, layered panels and plush cushioning for everyday comfort with standout style. Colorway: Sand.",
+    "price": 10499,
+    "brand": "Puma",
+    "category": "lifestyle",
+    "images": [
+      "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1607522370275-f14206abe5d3?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "stock": 94,
+    "isActive": true
+  },
+  {
+    "name": "Nike Vaporfly 3 'Burgundy'",
+    "description": "Engineered mesh upper with responsive foam midsole for a smooth, energetic ride. Ideal for daily training, tempo runs and long distances. Colorway: Burgundy.",
+    "price": 17499,
+    "brand": "Nike",
+    "category": "running",
+    "images": [
+      "https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1512374382149-233c42b6a83b?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "stock": 64,
+    "isActive": true
+  },
+  {
+    "name": "Under Armour Curry 11 'University Red'",
+    "description": "Court-ready performance with lockdown fit, responsive cushioning and multidirectional traction for quick cuts and explosive moves. Colorway: University Red.",
+    "price": 20499,
+    "brand": "Under Armour",
+    "category": "basketball",
+    "images": [
+      "https://images.unsplash.com/photo-1584735175315-9d5df23860e6?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1600269452121-4f2416e55c28?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1512374382149-233c42b6a83b?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "stock": 97,
+    "isActive": true
+  },
+  {
+    "name": "Johnston & Murphy Conard Cap Toe 'Burgundy'",
+    "description": "Handcrafted from full-grain calfskin with Goodyear-welted leather sole. A refined classic for office wear, weddings and formal occasions. Colorway: Burgundy.",
+    "price": 40999,
+    "brand": "Johnston & Murphy",
+    "category": "formal",
+    "images": [
+      "https://images.unsplash.com/photo-1551107696-a4b0c5a0d9a2?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1512374382149-233c42b6a83b?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1560769629-975ec94e6a86?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "stock": 65,
+    "isActive": true
+  },
+  {
+    "name": "Christian Louboutin Greggo Flat 'Tan Suede'",
+    "description": "Handcrafted from full-grain calfskin with Goodyear-welted leather sole. A refined classic for office wear, weddings and formal occasions. Colorway: Tan Suede.",
+    "price": 29999,
+    "brand": "Christian Louboutin",
+    "category": "formal",
+    "images": [
+      "https://images.unsplash.com/photo-1514989940723-e8e51635b782?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1460353581641-37baddab0fa2?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "stock": 40,
+    "isActive": true
+  },
+  {
+    "name": "Hoka Clifton 9 'Tan Suede'",
+    "description": "Engineered mesh upper with responsive foam midsole for a smooth, energetic ride. Ideal for daily training, tempo runs and long distances. Colorway: Tan Suede.",
+    "price": 11499,
+    "brand": "Hoka",
+    "category": "running",
+    "images": [
+      "https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1514989940723-e8e51635b782?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1600269452121-4f2416e55c28?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "stock": 74,
+    "isActive": true
+  },
+  {
+    "name": "Salvatore Ferragamo Riley Oxford 'White/Sail'",
+    "description": "Handcrafted from full-grain calfskin with Goodyear-welted leather sole. A refined classic for office wear, weddings and formal occasions. Colorway: White/Sail.",
+    "price": 21999,
+    "brand": "Salvatore Ferragamo",
+    "category": "formal",
+    "images": [
+      "https://images.unsplash.com/photo-1539185441755-769473a23570?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      7,
+      8,
+      9,
+      10
+    ],
+    "stock": 57,
+    "isActive": true
+  },
+  {
+    "name": "On Cloudmonster 'Dark Grey'",
+    "description": "Engineered mesh upper with responsive foam midsole for a smooth, energetic ride. Ideal for daily training, tempo runs and long distances. Colorway: Dark Grey.",
+    "price": 18999,
+    "brand": "On",
+    "category": "running",
+    "images": [
+      "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1607522370275-f14206abe5d3?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "stock": 103,
+    "isActive": true
+  },
+  {
+    "name": "Converse Chuck 70 Hi 'Off-White/Cream'",
+    "description": "A timeless low-profile sneaker with premium leather uppers, cushioned insole and durable rubber cupsole. Built for all-day street style. Colorway: Off-White/Cream.",
+    "price": 54499,
+    "brand": "Converse",
+    "category": "sneakers",
+    "images": [
+      "https://images.unsplash.com/photo-1597045566677-8cf032ed6634?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1539185441755-769473a23570?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "stock": 0,
+    "isActive": true
+  },
+  {
+    "name": "Vans Old Skool Premium 'Olive'",
+    "description": "A timeless low-profile sneaker with premium leather uppers, cushioned insole and durable rubber cupsole. Built for all-day street style. Colorway: Olive.",
+    "price": 36499,
+    "brand": "Vans",
+    "category": "sneakers",
+    "images": [
+      "https://images.unsplash.com/photo-1551107696-a4b0c5a0d9a2?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "stock": 60,
+    "isActive": true
+  },
+  {
+    "name": "Santoni Double Monk Strap 'Tan Suede'",
+    "description": "Handcrafted from full-grain calfskin with Goodyear-welted leather sole. A refined classic for office wear, weddings and formal occasions. Colorway: Tan Suede.",
+    "price": 14999,
+    "brand": "Santoni",
+    "category": "formal",
+    "images": [
+      "https://images.unsplash.com/photo-1539185441755-769473a23570?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1560769629-975ec94e6a86?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1512374382149-233c42b6a83b?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "stock": 84,
+    "isActive": true
+  },
+  {
+    "name": "Red Wing Iron Ranger 8111 'Burgundy'",
+    "description": "Rugged premium leather boot with reinforced stitching, cushioned footbed and grippy lug outsole. Made to age beautifully with wear. Colorway: Burgundy.",
+    "price": 12999,
+    "brand": "Red Wing",
+    "category": "boots",
+    "images": [
+      "https://images.unsplash.com/photo-1597045566677-8cf032ed6634?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1584735175315-9d5df23860e6?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "stock": 59,
+    "isActive": true
+  },
+  {
+    "name": "Asics Gel-Nimbus 26 'Bone/Gum'",
+    "description": "Engineered mesh upper with responsive foam midsole for a smooth, energetic ride. Ideal for daily training, tempo runs and long distances. Colorway: Bone/Gum.",
+    "price": 23999,
+    "brand": "Asics",
+    "category": "running",
+    "images": [
+      "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1514989940723-e8e51635b782?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1539185441755-769473a23570?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "stock": 63,
+    "isActive": true
+  },
+  {
+    "name": "Timberland 6-Inch Premium Waterproof 'Dark Grey'",
+    "description": "Rugged premium leather boot with reinforced stitching, cushioned footbed and grippy lug outsole. Made to age beautifully with wear. Colorway: Dark Grey.",
+    "price": 32999,
+    "brand": "Timberland",
+    "category": "boots",
+    "images": [
+      "https://images.unsplash.com/photo-1539185441755-769473a23570?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1514989940723-e8e51635b782?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1607522370275-f14206abe5d3?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "stock": 15,
+    "isActive": true
+  },
+  {
+    "name": "New Balance 990v6 Made in USA 'Tan Suede'",
+    "description": "Iconic silhouette reimagined with premium suede and mesh, layered panels and plush cushioning for everyday comfort with standout style. Colorway: Tan Suede.",
+    "price": 12499,
+    "brand": "New Balance",
+    "category": "lifestyle",
+    "images": [
+      "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1588361861040-ac9b1018f6d5?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "stock": 104,
+    "isActive": true
+  },
+  {
+    "name": "Chelsea Co. Suede Chelsea 'University Red'",
+    "description": "Rugged premium leather boot with reinforced stitching, cushioned footbed and grippy lug outsole. Made to age beautifully with wear. Colorway: University Red.",
+    "price": 13499,
+    "brand": "Chelsea Co.",
+    "category": "boots",
+    "images": [
+      "https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "stock": 35,
+    "isActive": true
+  },
+  {
+    "name": "Asics Novablast 4 'Bone/Gum'",
+    "description": "Engineered mesh upper with responsive foam midsole for a smooth, energetic ride. Ideal for daily training, tempo runs and long distances. Colorway: Bone/Gum.",
+    "price": 17999,
+    "brand": "Asics",
+    "category": "running",
+    "images": [
+      "https://images.unsplash.com/photo-1597045566677-8cf032ed6634?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1512374382149-233c42b6a83b?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "stock": 103,
+    "isActive": true
+  },
+  {
+    "name": "Nike Air Force 1 '07 Premium 'Dark Grey'",
+    "description": "A timeless low-profile sneaker with premium leather uppers, cushioned insole and durable rubber cupsole. Built for all-day street style. Colorway: Dark Grey.",
+    "price": 19999,
+    "brand": "Nike",
+    "category": "sneakers",
+    "images": [
+      "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1560769629-975ec94e6a86?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "stock": 8,
+    "isActive": true
+  },
+  {
+    "name": "Common Projects Chelsea Boot 'Cognac Brown'",
+    "description": "Rugged premium leather boot with reinforced stitching, cushioned footbed and grippy lug outsole. Made to age beautifully with wear. Colorway: Cognac Brown.",
+    "price": 48499,
+    "brand": "Common Projects",
+    "category": "boots",
+    "images": [
+      "https://images.unsplash.com/photo-1539185441755-769473a23570?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1584735175315-9d5df23860e6?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "stock": 93,
+    "isActive": true
+  },
+  {
+    "name": "Crockett & Jones Hallam Derby 'University Red'",
+    "description": "Handcrafted from full-grain calfskin with Goodyear-welted leather sole. A refined classic for office wear, weddings and formal occasions. Colorway: University Red.",
+    "price": 28999,
+    "brand": "Crockett & Jones",
+    "category": "formal",
+    "images": [
+      "https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      7,
+      8,
+      9,
+      10
+    ],
+    "stock": 59,
+    "isActive": true
+  },
+  {
+    "name": "Salomon Quest 4 GTX 'University Red'",
+    "description": "Rugged premium leather boot with reinforced stitching, cushioned footbed and grippy lug outsole. Made to age beautifully with wear. Colorway: University Red.",
+    "price": 35499,
+    "brand": "Salomon",
+    "category": "boots",
+    "images": [
+      "https://images.unsplash.com/photo-1600269452121-4f2416e55c28?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1607522370275-f14206abe5d3?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "stock": 18,
+    "isActive": true
+  },
+  {
+    "name": "Off-White Out Of Office 'Olive'",
+    "description": "Iconic silhouette reimagined with premium suede and mesh, layered panels and plush cushioning for everyday comfort with standout style. Colorway: Olive.",
+    "price": 57499,
+    "brand": "Off-White",
+    "category": "lifestyle",
+    "images": [
+      "https://images.unsplash.com/photo-1512374382149-233c42b6a83b?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1607522370275-f14206abe5d3?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "stock": 71,
+    "isActive": true
+  },
+  {
+    "name": "Thursday Captain Lace-Up 'University Red'",
+    "description": "Rugged premium leather boot with reinforced stitching, cushioned footbed and grippy lug outsole. Made to age beautifully with wear. Colorway: University Red.",
+    "price": 28499,
+    "brand": "Thursday",
+    "category": "boots",
+    "images": [
+      "https://images.unsplash.com/photo-1551107696-a4b0c5a0d9a2?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1512374382149-233c42b6a83b?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "stock": 98,
+    "isActive": true
+  },
+  {
+    "name": "On Cloudsurfer 'Off-White/Cream'",
+    "description": "Engineered mesh upper with responsive foam midsole for a smooth, energetic ride. Ideal for daily training, tempo runs and long distances. Colorway: Off-White/Cream.",
+    "price": 14499,
+    "brand": "On",
+    "category": "running",
+    "images": [
+      "https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1514989940723-e8e51635b782?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "stock": 36,
+    "isActive": true
+  },
+  {
+    "name": "Tod's Gommino Driving Shoe 'Tan Suede'",
+    "description": "Slip-on elegance in soft premium leather with hand-stitched apron toe and leather lining. Perfect for smart-casual and summer dressing. Colorway: Tan Suede.",
+    "price": 84499,
+    "brand": "Tod's",
+    "category": "loafers",
+    "images": [
+      "https://images.unsplash.com/photo-1539185441755-769473a23570?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1600269452121-4f2416e55c28?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "stock": 46,
+    "isActive": true
+  },
+  {
+    "name": "Blundstone Original 500 'Bone/Gum'",
+    "description": "Rugged premium leather boot with reinforced stitching, cushioned footbed and grippy lug outsole. Made to age beautifully with wear. Colorway: Bone/Gum.",
+    "price": 42999,
+    "brand": "Blundstone",
+    "category": "boots",
+    "images": [
+      "https://images.unsplash.com/photo-1514989940723-e8e51635b782?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1600269452121-4f2416e55c28?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1584735175315-9d5df23860e6?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "stock": 94,
+    "isActive": true
+  },
+  {
+    "name": "Massimo Dutti Suede Tassel Loafer 'Cognac Brown'",
+    "description": "Slip-on elegance in soft premium leather with hand-stitched apron toe and leather lining. Perfect for smart-casual and summer dressing. Colorway: Cognac Brown.",
+    "price": 82999,
+    "brand": "Massimo Dutti",
+    "category": "loafers",
+    "images": [
+      "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "stock": 67,
+    "isActive": true
+  },
+  {
+    "name": "Ted Baker Kampton Brogue 'Burgundy'",
+    "description": "Handcrafted from full-grain calfskin with Goodyear-welted leather sole. A refined classic for office wear, weddings and formal occasions. Colorway: Burgundy.",
+    "price": 62499,
+    "brand": "Ted Baker",
+    "category": "formal",
+    "images": [
+      "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1584735175315-9d5df23860e6?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1512374382149-233c42b6a83b?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      7,
+      8,
+      9,
+      10
+    ],
+    "stock": 16,
+    "isActive": true
+  },
+  {
+    "name": "Mizuno Wave Rider 28 'Cognac Brown'",
+    "description": "Engineered mesh upper with responsive foam midsole for a smooth, energetic ride. Ideal for daily training, tempo runs and long distances. Colorway: Cognac Brown.",
+    "price": 13499,
+    "brand": "Mizuno",
+    "category": "running",
+    "images": [
+      "https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1588361861040-ac9b1018f6d5?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "stock": 72,
+    "isActive": true
+  },
+  {
+    "name": "Brooks Ghost 16 'Dark Grey'",
+    "description": "Engineered mesh upper with responsive foam midsole for a smooth, energetic ride. Ideal for daily training, tempo runs and long distances. Colorway: Dark Grey.",
+    "price": 16999,
+    "brand": "Brooks",
+    "category": "running",
+    "images": [
+      "https://images.unsplash.com/photo-1551107696-a4b0c5a0d9a2?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1600269452121-4f2416e55c28?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1588361861040-ac9b1018f6d5?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "stock": 39,
+    "isActive": true
+  },
+  {
+    "name": "Wolverine 1000 Mile 'Cognac Brown'",
+    "description": "Rugged premium leather boot with reinforced stitching, cushioned footbed and grippy lug outsole. Made to age beautifully with wear. Colorway: Cognac Brown.",
+    "price": 27499,
+    "brand": "Wolverine",
+    "category": "boots",
+    "images": [
+      "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1600269452121-4f2416e55c28?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "stock": 102,
+    "isActive": true
+  },
+  {
+    "name": "Grenson Fred Brogue Boot 'Sand'",
+    "description": "Rugged premium leather boot with reinforced stitching, cushioned footbed and grippy lug outsole. Made to age beautifully with wear. Colorway: Sand.",
+    "price": 22999,
+    "brand": "Grenson",
+    "category": "boots",
+    "images": [
+      "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1514989940723-e8e51635b782?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1460353581641-37baddab0fa2?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "stock": 17,
+    "isActive": true
+  },
+  {
+    "name": "Puma Suede XL 'Navy/White'",
+    "description": "A timeless low-profile sneaker with premium leather uppers, cushioned insole and durable rubber cupsole. Built for all-day street style. Colorway: Navy/White.",
+    "price": 28499,
+    "brand": "Puma",
+    "category": "sneakers",
+    "images": [
+      "https://images.unsplash.com/photo-1560769629-975ec94e6a86?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "stock": 21,
+    "isActive": true
+  },
+  {
+    "name": "Yeezy Boost 350 V2 'Cognac Brown'",
+    "description": "Iconic silhouette reimagined with premium suede and mesh, layered panels and plush cushioning for everyday comfort with standout style. Colorway: Cognac Brown.",
+    "price": 15999,
+    "brand": "Yeezy",
+    "category": "lifestyle",
+    "images": [
+      "https://images.unsplash.com/photo-1551107696-a4b0c5a0d9a2?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "stock": 101,
+    "isActive": true
+  },
+  {
+    "name": "Prada Monolith Loafer 'Tan Suede'",
+    "description": "Slip-on elegance in soft premium leather with hand-stitched apron toe and leather lining. Perfect for smart-casual and summer dressing. Colorway: Tan Suede.",
+    "price": 23499,
+    "brand": "Prada",
+    "category": "loafers",
+    "images": [
+      "https://images.unsplash.com/photo-1597045566677-8cf032ed6634?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "stock": 48,
+    "isActive": true
+  },
+  {
+    "name": "Axel Arigato Clean 90 'Bone/Gum'",
+    "description": "A timeless low-profile sneaker with premium leather uppers, cushioned insole and durable rubber cupsole. Built for all-day street style. Colorway: Bone/Gum.",
+    "price": 12499,
+    "brand": "Axel Arigato",
+    "category": "sneakers",
+    "images": [
+      "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "stock": 14,
+    "isActive": true
+  },
+  {
+    "name": "Gucci Horsebit Leather Loafer 'Off-White/Cream'",
+    "description": "Slip-on elegance in soft premium leather with hand-stitched apron toe and leather lining. Perfect for smart-casual and summer dressing. Colorway: Off-White/Cream.",
+    "price": 16999,
+    "brand": "Gucci",
+    "category": "loafers",
+    "images": [
+      "https://images.unsplash.com/photo-1597045566677-8cf032ed6634?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "stock": 20,
+    "isActive": true
+  },
+  {
+    "name": "Clarks Desert Boot 'Burgundy'",
+    "description": "Rugged premium leather boot with reinforced stitching, cushioned footbed and grippy lug outsole. Made to age beautifully with wear. Colorway: Burgundy.",
+    "price": 38499,
+    "brand": "Clarks",
+    "category": "boots",
+    "images": [
+      "https://images.unsplash.com/photo-1584735175315-9d5df23860e6?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1460353581641-37baddab0fa2?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "stock": 61,
+    "isActive": true
+  },
+  {
+    "name": "Golden Goose Super-Star 'Cognac Brown'",
+    "description": "A timeless low-profile sneaker with premium leather uppers, cushioned insole and durable rubber cupsole. Built for all-day street style. Colorway: Cognac Brown.",
+    "price": 47499,
+    "brand": "Golden Goose",
+    "category": "sneakers",
+    "images": [
+      "https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1597045566677-8cf032ed6634?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "stock": 99,
+    "isActive": true
+  },
+  {
+    "name": "Adidas Ultraboost Light 'White/Sail'",
+    "description": "Engineered mesh upper with responsive foam midsole for a smooth, energetic ride. Ideal for daily training, tempo runs and long distances. Colorway: White/Sail.",
+    "price": 22499,
+    "brand": "Adidas",
+    "category": "running",
+    "images": [
+      "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1514989940723-e8e51635b782?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "stock": 27,
+    "isActive": true
+  },
+  {
+    "name": "Puma Deviate Nitro 3 'Burgundy'",
+    "description": "Engineered mesh upper with responsive foam midsole for a smooth, energetic ride. Ideal for daily training, tempo runs and long distances. Colorway: Burgundy.",
+    "price": 10999,
+    "brand": "Puma",
+    "category": "running",
+    "images": [
+      "https://images.unsplash.com/photo-1607522370275-f14206abe5d3?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1512374382149-233c42b6a83b?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "stock": 34,
+    "isActive": true
+  },
+  {
+    "name": "Jordan Air Jordan 4 Retro 'Cognac Brown'",
+    "description": "Court-ready performance with lockdown fit, responsive cushioning and multidirectional traction for quick cuts and explosive moves. Colorway: Cognac Brown.",
+    "price": 16499,
+    "brand": "Jordan",
+    "category": "basketball",
+    "images": [
+      "https://images.unsplash.com/photo-1512374382149-233c42b6a83b?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "stock": 105,
+    "isActive": true
+  },
+  {
+    "name": "Nike Sabrina 2 'University Red'",
+    "description": "Court-ready performance with lockdown fit, responsive cushioning and multidirectional traction for quick cuts and explosive moves. Colorway: University Red.",
+    "price": 21499,
+    "brand": "Nike",
+    "category": "basketball",
+    "images": [
+      "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1607522370275-f14206abe5d3?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "stock": 87,
+    "isActive": true
+  },
+  {
+    "name": "Saint Laurent Wyatt Harness Boot 'Bone/Gum'",
+    "description": "Rugged premium leather boot with reinforced stitching, cushioned footbed and grippy lug outsole. Made to age beautifully with wear. Colorway: Bone/Gum.",
+    "price": 28499,
+    "brand": "Saint Laurent",
+    "category": "boots",
+    "images": [
+      "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1560769629-975ec94e6a86?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "stock": 81,
+    "isActive": true
+  },
+  {
+    "name": "Adidas Gazelle Indoor 'Sand'",
+    "description": "A timeless low-profile sneaker with premium leather uppers, cushioned insole and durable rubber cupsole. Built for all-day street style. Colorway: Sand.",
+    "price": 46499,
+    "brand": "Adidas",
+    "category": "sneakers",
+    "images": [
+      "https://images.unsplash.com/photo-1512374382149-233c42b6a83b?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1584735175315-9d5df23860e6?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "stock": 94,
+    "isActive": true
+  },
+  {
+    "name": "Alexander McQueen Oversized Sneaker 'Olive'",
+    "description": "A timeless low-profile sneaker with premium leather uppers, cushioned insole and durable rubber cupsole. Built for all-day street style. Colorway: Olive.",
+    "price": 26999,
+    "brand": "Alexander McQueen",
+    "category": "sneakers",
+    "images": [
+      "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1512374382149-233c42b6a83b?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "stock": 118,
+    "isActive": true
+  },
+  {
+    "name": "Dr. Martens 2976 Chelsea 'Olive'",
+    "description": "Rugged premium leather boot with reinforced stitching, cushioned footbed and grippy lug outsole. Made to age beautifully with wear. Colorway: Olive.",
+    "price": 31999,
+    "brand": "Dr. Martens",
+    "category": "boots",
+    "images": [
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?w=800&q=80&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=800&q=80&auto=format&fit=crop"
+    ],
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "stock": 112,
+    "isActive": true
+  }
+]
