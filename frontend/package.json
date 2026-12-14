@@ -1,0 +1,11 @@
+{
+  "name": "@laced-up/frontend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Laced Up customer storefront",
+  "scripts": {
+    "dev": "echo \"Add your frontend dev server (e.g. vite, next)\" && exit 1",
+    "build": "echo \"Add build script\" && exit 1",
+    "test": "echo \"No tests yet\" && exit 0"
+  }
+}

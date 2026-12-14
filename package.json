@@ -1,0 +1,23 @@
+{
+  "name": "laced-up",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Laced Up ecommerce monorepo (storefront, admin, API)",
+  "license": "ISC",
+  "author": "anjul sharma",
+  "workspaces": [
+    "backend",
+    "frontend",
+    "admin"
+  ],
+  "scripts": {
+    "dev:backend": "npm run dev -w @laced-up/backend",
+    "dev:frontend": "npm run dev -w @laced-up/frontend",
+    "dev:admin": "npm run dev -w @laced-up/admin",
+    "install:all": "npm install",
+    "test": "npm run test --workspaces --if-present"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
