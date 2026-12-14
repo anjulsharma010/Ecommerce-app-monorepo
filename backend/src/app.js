@@ -3,7 +3,6 @@ require("dotenv").config();
 const express = require("express");
 const cors = require("cors");
 const connectDB = require("./config/db");
-const productRoutes = require("./routes/product.routes");
 
 const app = express();
 const port = process.env.PORT || 1008;
@@ -30,7 +29,7 @@ app.get("/health", (req, res) => {
   res.send("Server started");
 });
 
-app.use("/api/products", productRoutes);
+app.use("/api", require("./routes/index"));     // http://localhost:1008/api/products
 
 connectDB()
   .then(() => {
