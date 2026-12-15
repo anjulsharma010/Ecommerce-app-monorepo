@@ -92,6 +92,61 @@ img {
   color: #fff;
 }
 
+.sidebar__footer {
+  margin-top: auto;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  display: grid;
+  gap: 0.65rem;
+}
+
+.sidebar__user {
+  margin: 0;
+  font-size: 0.85rem;
+  color: #93b5a4;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.sidebar__logout {
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 8px;
+  padding: 0.55rem 0.75rem;
+  background: transparent;
+  color: #e8efe9;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  text-align: left;
+}
+
+.sidebar__logout:hover {
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.auth-standalone {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 1.5rem;
+}
+
+.auth-panel {
+  width: min(100%, 440px);
+}
+
+.auth-panel__footer {
+  margin: 1.25rem 0 0;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.auth-inline-link {
+  color: var(--accent);
+  font-weight: 600;
+}
+
 .admin-main {
   padding: 1.5rem;
 }

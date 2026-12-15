@@ -1,5 +1,6 @@
 import { Manrope, Syne } from "next/font/google";
 import Header from "@/components/Header";
+import Providers from "@/components/Providers";
 import "./globals.css";
 
 const manrope = Manrope({
@@ -23,8 +24,10 @@ export default function RootLayout({ children }) {
     <html lang="en">
       <body className={`${manrope.variable} ${syne.variable}`}>
         <div className="app-shell">
-          <Header />
-          {children}
+          <Providers>
+            <Header />
+            {children}
+          </Providers>
         </div>
       </body>
     </html>

@@ -1,8 +1,14 @@
 import { NavLink, Route, Routes } from "react-router-dom";
-import ProductsPage from "./pages/ProductsPage.jsx";
+import RequireAuth from "./components/RequireAuth.jsx";
+import { useAuth } from "./context/AuthContext.jsx";
+import LoginPage from "./pages/LoginPage.jsx";
 import ProductFormPage from "./pages/ProductFormPage.jsx";
+import ProductsPage from "./pages/ProductsPage.jsx";
+import SignupPage from "./pages/SignupPage.jsx";
 
-export default function App() {
+function AdminLayout() {
+  const { user, logout } = useAuth();
+
   return (
     <div className="admin-shell">
       <aside className="sidebar">
@@ -16,6 +22,16 @@ export default function App() {
           </NavLink>
           <NavLink to="/products/new">Add product</NavLink>
         </nav>
+        <div className="sidebar__footer">
+          {user?.email && (
+            <p className="sidebar__user" title={user.email}>
+              {user.name || user.email}
+            </p>
+          )}
+          <button type="button" className="sidebar__logout" onClick={logout}>
+            Log out
+          </button>
+        </div>
       </aside>
 
       <div className="admin-main">
@@ -26,5 +42,22 @@ export default function App() {
         </Routes>
       </div>
     </div>
+  );
+}
+
+export default function App() {
+  return (
+    <Routes>
+      <Route path="/login" element={<LoginPage />} />
+      <Route path="/signup" element={<SignupPage />} />
+      <Route
+        path="/*"
+        element={
+          <RequireAuth>
+            <AdminLayout />
+          </RequireAuth>
+        }
+      />
+    </Routes>
   );
 }
