@@ -1,0 +1,21 @@
+# Render Blueprint — import in Dashboard or connect repo with this file.
+# Set secret env vars in Render UI (MONGO_URI, JWT_SECRET); do not commit real values.
+services:
+  - type: web
+    name: laced-up-api
+    runtime: node
+    rootDir: backend
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: MONGO_URI
+        sync: false
+      - key: JWT_SECRET
+        sync: false
+      - key: JWT_EXPIRES_IN
+        value: 7d
+      - key: CORS_ORIGIN
+        sync: false
