@@ -33,7 +33,7 @@ app.use("/api", require("./routes/index"));     // http://localhost:1008/api/pro
 
 connectDB()
   .then(() => {
-    app.listen(port, "0.0.0.0", () => {
+    app.listen(port, () => {
       console.log("Server started running on port " + port);
     });
   })
