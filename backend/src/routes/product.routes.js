@@ -6,13 +6,15 @@ const {
   updateProduct,
   deleteProduct,
 } = require("../controllers/product.controller");
+const { adminOnly } = require("../middlewares/auth.middleware");
 
 const router = express.Router();
 
-router.post("/", createProduct);
 router.get("/", getProducts);
 router.get("/:id", getProductById);
-router.put("/:id", updateProduct);
-router.delete("/:id", deleteProduct);
+
+router.post("/",adminOnly, createProduct);
+router.put("/:id",adminOnly, updateProduct);
+router.delete("/:id",adminOnly, deleteProduct);
 
 module.exports = router;
