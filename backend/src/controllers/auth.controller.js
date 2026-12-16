@@ -65,65 +65,105 @@ async function register(req, res) {
 }
 
 async function login(req, res) {
-    try {
-      const { email, password } = req.body;
-  
-      if (!email || !password) {
-        return res.status(400).json({
-          success: false,
-          message: "Email and password are required",
-        });
-      }
-  
-      const user = await User.findOne({ email });
-      if (!user) {
-        return res.status(401).json({
-          success: false,
-          message: "Invalid email or password",
-        });
-      }
-  
-      // Akshay style schema method
-      const isPasswordValid = await user.validatePassword(password);
-      if (!isPasswordValid) {
-        return res.status(401).json({
-          success: false,
-          message: "Invalid email or password",
-        });
-      }
-  
-      const token = signToken(user._id);
-  
-      return res.status(200).json({
-        success: true,
-        message: "Login successful",
-        data: {
-          user: {
-            id: user._id,
-            name: user.name,
-            email: user.email,
-            role: user.role,
-          },
-          token,
-        },
-      });
-    } catch (error) {
-      return res.status(500).json({
+  try {
+    const { email, password } = req.body;
+
+    if (!email || !password) {
+      return res.status(400).json({
         success: false,
-        message: error.message,
+        message: "Email and password are required",
       });
     }
-  }
-  async function getMe(req, res) {
+
+    const user = await User.findOne({ email });
+    if (!user) {
+      return res.status(401).json({
+        success: false,
+        message: "Invalid email or password",
+      });
+    }
+
+    // Akshay style schema method
+    const isPasswordValid = await user.validatePassword(password);
+    if (!isPasswordValid) {
+      return res.status(401).json({
+        success: false,
+        message: "Invalid email or password",
+      });
+    }
+
+    const token = signToken(user._id);
+
     return res.status(200).json({
       success: true,
-      message: "Profile fetched",
-      data: req.user,
+      message: "Login successful",
+      data: {
+        user: {
+          id: user._id,
+          name: user.name,
+          email: user.email,
+          role: user.role,
+        },
+        token,
+      },
+    });
+  } catch (error) {
+    return res.status(500).json({
+      success: false,
+      message: error.message,
     });
   }
-  
-  module.exports = {
-    register,
-    login,
-    getMe,
-  };
+}
+async function getMe(req, res) {
+  return res.status(200).json({
+    success: true,
+    message: "Profile fetched",
+    data: req.user,
+  });
+}
+
+async function updateProfile(req, res) {
+  try {
+    const { name, email } = req.body;
+
+    if (!name && !email) {
+      return res.status(400).json({
+        success: false,
+        message: "Name or email is required",
+      });
+    }
+
+    if (email) {
+      const exists = await User.findOne({ email });
+      if (exists) {
+        return res.status(400).json({
+          success: false,
+          message: "Email already registered",
+        });
+      }
+    }
+    const updates = {};
+    if (name) updates.name = name;
+    if (email) updates.email = email;
+
+    const user = await User.findByIdAndUpdate(req.user._id, updates, { new: true, runValidators: true }).select("-password");
+    return res.status(200).json({
+      success: true,
+      message: "Profile updated",
+      data: user,
+    })
+  } catch (error) {
+    return res.status(500).json({
+      success: false,
+      message: error.message,
+    })
+  }
+}
+
+
+module.exports = {
+  register,
+  login,
+  getMe,
+  updateProfile,
+};
