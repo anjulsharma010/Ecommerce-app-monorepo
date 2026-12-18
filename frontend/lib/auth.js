@@ -40,3 +40,35 @@ export async function loginWithEmail(email, password) {
 export async function registerWithEmail(name, email, password) {
   return authRequest("/api/auth/register", { name, email, password });
 }
+
+export async function fetchMe(token) {
+  const res = await fetch(`${API_URL}/api/auth/me`, {
+    headers: {
+      Authorization: `Bearer ${token}`,
+    },
+    cache: "no-store",
+  });
+  const json = await res.json().catch(() => ({}));
+  if (!res.ok || json.success === false) {
+    const err = new Error(json.message || "Failed to load profile");
+    err.status = res.status;
+    throw err;
+  }
+  return json.data;
+}
+
+export async function updateMyProfile(token, payload) {
+  const res = await fetch(`${API_URL}/api/auth/me`, {
+    method: "PATCH",
+    headers: {
+      "Content-Type": "application/json",
+      Authorization: `Bearer ${token}`,
+    },
+    body: JSON.stringify(payload),
+  });
+  const json = await res.json().catch(() => ({}));
+  if (!res.ok || json.success === false) {
+    throw new Error(json.message || "Failed to update profile");
+  }
+  return json.data;
+}

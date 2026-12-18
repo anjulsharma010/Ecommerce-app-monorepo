@@ -7,7 +7,7 @@ import { useAuth } from "@/components/AuthProvider";
 export default function Header() {
   const pathname = usePathname();
   const router = useRouter();
-  const { user, isLoggedIn, ready, logout } = useAuth();
+  const { user, isLoggedIn, isAdmin, ready, logout } = useAuth();
 
   function handleLogout() {
     logout();
@@ -25,7 +25,17 @@ export default function Header() {
         </Link>
         {ready && isLoggedIn ? (
           <>
-            <span className="nav__user">{user?.name}</span>
+            {isAdmin && (
+              <Link
+                href="/admin/products"
+                className={pathname.startsWith("/admin") ? "active" : ""}
+              >
+                Admin
+              </Link>
+            )}
+            <Link href="/profile" className={pathname === "/profile" ? "active" : ""}>
+              {user?.name || "Profile"}
+            </Link>
             <button type="button" className="nav__btn" onClick={handleLogout}>
               Log out
             </button>

@@ -134,7 +134,7 @@ async function updateProfile(req, res) {
     }
 
     if (email) {
-      const exists = await User.findOne({ email });
+      const exists = await User.findOne({ email, _id: { $ne: req.user._id } });
       if (exists) {
         return res.status(400).json({
           success: false,
